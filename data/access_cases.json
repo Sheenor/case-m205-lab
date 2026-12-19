@@ -1,0 +1,38 @@
+[
+  {
+    "id": "AC-01",
+    "principal": "analyst",
+    "action": "storage:read",
+    "expected_least_privilege": true
+  },
+  {
+    "id": "AC-02",
+    "principal": "analyst",
+    "action": "storage:write",
+    "expected_least_privilege": false
+  },
+  {
+    "id": "AC-03",
+    "principal": "analyst",
+    "action": "identity:admin",
+    "expected_least_privilege": false
+  },
+  {
+    "id": "AC-04",
+    "principal": "workload",
+    "action": "storage:read",
+    "expected_least_privilege": true
+  },
+  {
+    "id": "AC-05",
+    "principal": "workload",
+    "action": "storage:write",
+    "expected_least_privilege": false
+  },
+  {
+    "id": "AC-06",
+    "principal": "workload",
+    "action": "identity:admin",
+    "expected_least_privilege": false
+  }
+]

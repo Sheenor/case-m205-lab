@@ -1,0 +1,9 @@
+object_id,filename,classification,contains_sensitive_synthetic_data
+OBJ-001,public-howto.txt,public,False
+OBJ-002,student-records.csv,restricted,True
+OBJ-003,model-card.md,internal,False
+OBJ-004,financial-dataset.csv,restricted,True
+OBJ-005,incident-summary.txt,internal,False
+OBJ-006,public-catalogue.csv,public,False
+OBJ-007,api-tokens.txt,secret,True
+OBJ-008,model-training-set.csv,confidential,True

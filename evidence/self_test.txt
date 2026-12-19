@@ -1,0 +1,2 @@
+PASS - 18 posture checks, 6 access cases, 10 AI simulator cases and 20 synthetic audit events loaded
+CAUTION - weak baseline behaviour is intentional; harden student_controls.json and retest

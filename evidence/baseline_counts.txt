@@ -1,0 +1,3 @@
+Baseline findings: 18
+High: 14
+Medium: 4

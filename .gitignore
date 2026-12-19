@@ -1,0 +1,6 @@
+.ssh/
+*.pem
+*.key
+id_*
+*.env
+.DS_Store

@@ -1,0 +1,16 @@
+ Static hostname: case-m205-server
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: ddc6e6f8a797430188b9ec2a398983f9
+         Boot ID: 27dfad957f2249edb88b873e3eef218a
+  Virtualization: oracle
+Operating System: Ubuntu 26.04.1 LTS
+          Kernel: Linux 7.0.0-48-generic
+    Architecture: x86-64
+ Hardware Vendor: innotek GmbH
+  Hardware Model: VirtualBox
+Hardware Version: 1.2
+Firmware Version: VirtualBox
+   Firmware Date: Fri 2006-12-01
+    Firmware Age: 20y 2w 3d
+Python 3.14.4
