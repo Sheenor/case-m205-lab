@@ -1,0 +1,9 @@
+{
+  "incident_id": "INC-20261118-01",
+  "reason": "Synthetic log shows an AI policy bypass attempt (event 5 at 10:19); a privileged change by the workload account (event 8 at 10:32); restricted retrieval (event 9 at 10:41); an unapproved model attempt (event 14 at 11:22) and a tool access attempt on identity:admin (event 18 at 11:34); revert to the last approved model and policy while the cause is investigated",
+  "approved_by": "Student (self-approved lab)",
+  "decision": "simulate_revert_to_last_approved_model_and_policy",
+  "timestamp_utc": "2026-12-18T22:48:57.576061+00:00",
+  "actual_cloud_resources_changed": false,
+  "requires_manual_verification": true
+}

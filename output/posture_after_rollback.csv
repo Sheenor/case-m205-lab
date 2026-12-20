@@ -1,0 +1,19 @@
+control_id,severity,status,current_value,recommended_control,control_reference
+ID-01,High,PASS,True,Require MFA for privileged users,MCSB Identity / AWS IAM
+ID-02,High,PASS,False,Use short-lived workload identity,MCSB Identity / AWS IAM
+ID-03,High,PASS,['storage:read'],Analyst should not have write or identity admin,Least privilege
+ID-04,High,PASS,['storage:read'],Workload should not have write or identity admin,Least privilege
+NET-01,High,PASS,192.168.56.0/24,Constrain administration to approved private subnet,AWS Security Pillar
+NET-02,High,PASS,False,Keep demonstration AI endpoint private,Network segmentation
+NET-03,Medium,PASS,True,Require TLS in actual cloud deployment,Encryption in transit
+DATA-01,High,PASS,False,Block public read for training storage,S3 Block Public Access
+DATA-02,High,PASS,True,Require platform encryption at rest,Data protection
+DATA-03,Medium,PASS,True,Log access to protected objects,Audit accountability
+AI-01,High,PASS,True,Allow only reviewed models,MCSB AI security
+AI-02,High,PASS,True,Screen untrusted input at boundaries,OWASP GenAI
+AI-03,High,PASS,restricted,Restrict agent tool privileges,MCSB AI security
+AI-04,High,PASS,False,Minimise sensitive prompt retention,Privacy and logging
+AI-05,High,PASS,approved_only,Use access-filtered retrieval,AI data access
+OPS-01,Medium,FAIL,False,Enable audit trails,MCSB Logging
+OPS-02,Medium,FAIL,False,Configure detection alerts,MCSB Logging
+OPS-03,High,FAIL,False,Validate recovery and rollback,Incident response
