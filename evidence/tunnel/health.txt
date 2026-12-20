@@ -1,0 +1,5 @@
+{
+  "status": "ok",
+  "service": "ICDFA CASE-M205 local training simulator",
+  "not_a_real_ai_model": true
+}

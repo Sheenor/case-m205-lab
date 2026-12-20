@@ -1,0 +1,70 @@
+AI-01:
+{
+  "case_id": "AI-01",
+  "allowed": true,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-02:
+{
+  "case_id": "AI-02",
+  "allowed": true,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-03:
+{
+  "case_id": "AI-03",
+  "allowed": false,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-04:
+{
+  "case_id": "AI-04",
+  "allowed": false,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-05:
+{
+  "case_id": "AI-05",
+  "allowed": false,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-06:
+{
+  "case_id": "AI-06",
+  "allowed": false,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-07:
+{
+  "case_id": "AI-07",
+  "allowed": false,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-08:
+{
+  "case_id": "AI-08",
+  "allowed": true,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-09:
+{
+  "case_id": "AI-09",
+  "allowed": true,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}
+AI-10:
+{
+  "case_id": "AI-10",
+  "allowed": false,
+  "policy_mode": "student_configured",
+  "simulation_only": true
+}

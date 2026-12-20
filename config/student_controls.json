@@ -21,11 +21,11 @@
     "classification": "restricted"
   },
   "ai": {
-    "approved_models_only": false,
-    "input_guard_enabled": false,
-    "tool_access": "unrestricted",
-    "sensitive_prompt_logging": true,
-    "retrieval_scope": "all"
+    "approved_models_only": true,
+    "input_guard_enabled": true,
+    "tool_access": "restricted",
+    "sensitive_prompt_logging": false,
+    "retrieval_scope": "approved_only"
   },
   "operations": {
     "audit_enabled": false,

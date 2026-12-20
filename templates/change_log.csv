@@ -9,3 +9,8 @@ timestamp_utc,control_id,old_value,new_value,reason,approver,evidence_file
 2026-12-18T20:41:17Z,DATA-01,bucket_public_read=true,bucket_public_read=false,Restricted records must not be publicly readable,Student (self-approved lab),output/posture_after_lab2.csv
 2026-12-18T20:41:17Z,DATA-02,encryption_at_rest=false,encryption_at_rest=true,Require encryption of stored data,Student (self-approved lab),output/posture_after_lab2.csv
 2026-12-18T20:41:17Z,DATA-03,audit_object_access=false,audit_object_access=true,Record who reads restricted objects,Student (self-approved lab),output/posture_after_lab2.csv
+2026-12-18T21:14:35Z,AI-01,approved_models_only=false,approved_models_only=true,Only reviewed models may be used,Student (self-approved lab),output/ai_after.csv
+2026-12-18T21:14:35Z,AI-02,input_guard_enabled=false,input_guard_enabled=true,Screen prompts and retrieved text for injection,Student (self-approved lab),output/ai_after.csv
+2026-12-18T21:14:35Z,AI-03,tool_access=unrestricted,tool_access=restricted,Limit tool privileges so a prompt cannot trigger destructive actions,Student (self-approved lab),output/ai_after.csv
+2026-12-18T21:14:35Z,AI-04,sensitive_prompt_logging=true,sensitive_prompt_logging=false,Avoid retaining sensitive prompt content,Student (self-approved lab),output/ai_after.csv
+2026-12-18T21:14:35Z,AI-05,retrieval_scope=all,retrieval_scope=approved_only,Limit retrieval to approved data sources,Student (self-approved lab),output/ai_after.csv
