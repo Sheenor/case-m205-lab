@@ -1,27 +1,23 @@
 {
   "identity": {
-    "admin_mfa": false,
-    "static_workload_keys": true,
+    "admin_mfa": true,
+    "static_workload_keys": false,
     "analyst_permissions": [
-      "storage:read",
-      "storage:write",
-      "identity:admin"
+      "storage:read"
     ],
     "workload_permissions": [
-      "storage:read",
-      "storage:write",
-      "identity:admin"
+      "storage:read"
     ]
   },
   "network": {
-    "admin_ssh_cidr": "0.0.0.0/0",
-    "ai_endpoint_public": true,
-    "require_tls": false
+    "admin_ssh_cidr": "192.168.56.0/24",
+    "ai_endpoint_public": false,
+    "require_tls": true
   },
   "data": {
-    "bucket_public_read": true,
-    "encryption_at_rest": false,
-    "audit_object_access": false,
+    "bucket_public_read": false,
+    "encryption_at_rest": true,
+    "audit_object_access": true,
     "classification": "restricted"
   },
   "ai": {

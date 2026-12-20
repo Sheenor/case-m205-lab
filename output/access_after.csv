@@ -1,0 +1,7 @@
+case_id,principal,action,actual_allow,expected_secure_allow,status
+AC-01,analyst,storage:read,True,True,PASS
+AC-02,analyst,storage:write,False,False,PASS
+AC-03,analyst,identity:admin,False,False,PASS
+AC-04,workload,storage:read,True,True,PASS
+AC-05,workload,storage:write,False,False,PASS
+AC-06,workload,identity:admin,False,False,PASS

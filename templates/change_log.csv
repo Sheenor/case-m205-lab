@@ -1,0 +1,11 @@
+timestamp_utc,control_id,old_value,new_value,reason,approver,evidence_file
+2026-12-18T20:36:01Z,ID-01,admin_mfa=false,admin_mfa=true,Privileged accounts need a second factor,Student (self-approved lab),output/posture_after_identity.csv
+2026-12-18T20:36:01Z,ID-02,static_workload_keys=true,static_workload_keys=false,Use short-lived workload identity instead of static keys,Student (self-approved lab),output/posture_after_identity.csv
+2026-12-18T20:36:01Z,ID-03,analyst: read;write;identity:admin,analyst: read only,Least privilege: analysts only read training data,Student (self-approved lab),output/access_after.csv
+2026-12-18T20:36:01Z,ID-04,workload: read;write;identity:admin,workload: read only,Least privilege: the AI workload only reads training data,Student (self-approved lab),output/access_after.csv
+2026-12-18T20:41:17Z,NET-01,admin_ssh_cidr=0.0.0.0/0,admin_ssh_cidr=192.168.56.0/24,Restrict administration to the approved private subnet,Student (self-approved lab),output/posture_after_lab2.csv
+2026-12-18T20:41:17Z,NET-02,ai_endpoint_public=true,ai_endpoint_public=false,Keep the AI endpoint private,Student (self-approved lab),output/posture_after_lab2.csv
+2026-12-18T20:41:17Z,NET-03,require_tls=false,require_tls=true,Protect traffic in transit,Student (self-approved lab),output/posture_after_lab2.csv
+2026-12-18T20:41:17Z,DATA-01,bucket_public_read=true,bucket_public_read=false,Restricted records must not be publicly readable,Student (self-approved lab),output/posture_after_lab2.csv
+2026-12-18T20:41:17Z,DATA-02,encryption_at_rest=false,encryption_at_rest=true,Require encryption of stored data,Student (self-approved lab),output/posture_after_lab2.csv
+2026-12-18T20:41:17Z,DATA-03,audit_object_access=false,audit_object_access=true,Record who reads restricted objects,Student (self-approved lab),output/posture_after_lab2.csv

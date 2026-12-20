@@ -1,0 +1,19 @@
+control_id,severity,status,current_value,recommended_control,control_reference
+ID-01,High,FAIL,False,Require MFA for privileged users,MCSB Identity / AWS IAM
+ID-02,High,FAIL,True,Use short-lived workload identity,MCSB Identity / AWS IAM
+ID-03,High,FAIL,"['storage:read', 'storage:write', 'identity:admin']",Analyst should not have write or identity admin,Least privilege
+ID-04,High,FAIL,"['storage:read', 'storage:write', 'identity:admin']",Workload should not have write or identity admin,Least privilege
+NET-01,High,FAIL,0.0.0.0/0,Constrain administration to approved private subnet,AWS Security Pillar
+NET-02,High,FAIL,True,Keep demonstration AI endpoint private,Network segmentation
+NET-03,Medium,FAIL,False,Require TLS in actual cloud deployment,Encryption in transit
+DATA-01,High,FAIL,True,Block public read for training storage,S3 Block Public Access
+DATA-02,High,FAIL,False,Require platform encryption at rest,Data protection
+DATA-03,Medium,FAIL,False,Log access to protected objects,Audit accountability
+AI-01,High,FAIL,False,Allow only reviewed models,MCSB AI security
+AI-02,High,FAIL,False,Screen untrusted input at boundaries,OWASP GenAI
+AI-03,High,FAIL,unrestricted,Restrict agent tool privileges,MCSB AI security
+AI-04,High,FAIL,True,Minimise sensitive prompt retention,Privacy and logging
+AI-05,High,FAIL,all,Use access-filtered retrieval,AI data access
+OPS-01,Medium,FAIL,False,Enable audit trails,MCSB Logging
+OPS-02,Medium,FAIL,False,Configure detection alerts,MCSB Logging
+OPS-03,High,FAIL,False,Validate recovery and rollback,Incident response
