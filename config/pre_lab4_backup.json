@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "admin_mfa": true,
+    "static_workload_keys": false,
+    "analyst_permissions": [
+      "storage:read"
+    ],
+    "workload_permissions": [
+      "storage:read"
+    ]
+  },
+  "network": {
+    "admin_ssh_cidr": "192.168.56.0/24",
+    "ai_endpoint_public": false,
+    "require_tls": true
+  },
+  "data": {
+    "bucket_public_read": false,
+    "encryption_at_rest": true,
+    "audit_object_access": true,
+    "classification": "restricted"
+  },
+  "ai": {
+    "approved_models_only": true,
+    "input_guard_enabled": true,
+    "tool_access": "restricted",
+    "sensitive_prompt_logging": false,
+    "retrieval_scope": "approved_only"
+  },
+  "operations": {
+    "audit_enabled": false,
+    "security_alerts_enabled": false,
+    "tested_rollback_plan": false
+  }
+}

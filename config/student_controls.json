@@ -28,8 +28,8 @@
     "retrieval_scope": "approved_only"
   },
   "operations": {
-    "audit_enabled": false,
-    "security_alerts_enabled": false,
-    "tested_rollback_plan": false
+    "audit_enabled": true,
+    "security_alerts_enabled": true,
+    "tested_rollback_plan": true
   }
 }

@@ -14,3 +14,6 @@ timestamp_utc,control_id,old_value,new_value,reason,approver,evidence_file
 2026-12-18T21:14:35Z,AI-03,tool_access=unrestricted,tool_access=restricted,Limit tool privileges so a prompt cannot trigger destructive actions,Student (self-approved lab),output/ai_after.csv
 2026-12-18T21:14:35Z,AI-04,sensitive_prompt_logging=true,sensitive_prompt_logging=false,Avoid retaining sensitive prompt content,Student (self-approved lab),output/ai_after.csv
 2026-12-18T21:14:35Z,AI-05,retrieval_scope=all,retrieval_scope=approved_only,Limit retrieval to approved data sources,Student (self-approved lab),output/ai_after.csv
+2026-12-19T01:02:09Z,OPS-01,audit_enabled=false,audit_enabled=true,Enable audit trails so incidents can be investigated,Student (self-approved lab),output/posture_final.csv
+2026-12-19T01:02:09Z,OPS-02,security_alerts_enabled=false,security_alerts_enabled=true,Detect suspicious activity such as disabled monitoring,Student (self-approved lab),output/posture_final.csv
+2026-12-19T01:02:09Z,OPS-03,tested_rollback_plan=false,tested_rollback_plan=true,Rollback simulation for INC-20261118-01 recorded and checks rerun (simulation only),Student (self-approved lab),output/rollback_record.json
