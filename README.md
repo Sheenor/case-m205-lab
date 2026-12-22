@@ -45,3 +45,6 @@ An AI assistant (Claude) helped with guidance, troubleshooting and first drafts 
 
 ## Security
 No keys, passwords or tokens are stored in this repository.
+
+## Report
+The technical report is in report/CASE-M205_Technical_Report - Adeshina Jimoh.pdf.
