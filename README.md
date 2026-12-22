@@ -33,7 +33,7 @@ VirtualBox on macOS; Ubuntu Server 24.04 (server) and a second Ubuntu Server VM 
 4. Rerun control_audit.py, access_validation.py and ai_policy_lab.py with --config config/student_controls.json
 
 ## Limitations
-- A simulation: a true flag does not enforce anything real (for example encryption_at_rest does not encrypt).
+- A simulation: a true flag does not enforce anything real (for example, encryption_at_rest does not encrypt).
 - The AI rule engine decides from risk tags, so 10/10 does not prove resistance to real prompt injection.
 - sensitive_prompt_logging is not used in the AI test decisions.
 - The audit log is synthetic; it cannot prove a real breach.
@@ -41,10 +41,10 @@ VirtualBox on macOS; Ubuntu Server 24.04 (server) and a second Ubuntu Server VM 
 - A zero-finding scan means the simulator checks pass, not that anything is certified secure.
 
 ## AI assistance disclosure
-An AI assistant (Claude) helped with guidance, troubleshooting and first drafts of some analysis and templates. I ran all commands myself, checked results against my own outputs, and edited the content.
+An AI assistant helped with guidance, troubleshooting, and first drafts of some analysis and templates. I ran all commands myself, checked results against my own outputs, and edited the content.
 
 ## Security
-No keys, passwords or tokens are stored in this repository.
+No keys, passwords, or tokens are stored in this repository.
 
 ## Report
 The technical report is in report/CASE-M205_Technical_Report - Adeshina Jimoh.pdf.
